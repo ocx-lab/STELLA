@@ -39,6 +39,6 @@ tmp
 *.pdb
 esm
 esm2
-Prot2Text
+/Prot2Text
 results*
 flash-attention

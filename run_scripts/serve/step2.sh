@@ -1,0 +1,1 @@
+python -m stella.serve.gradio_web_server --controller http://localhost:8000 --model-list-mode reload

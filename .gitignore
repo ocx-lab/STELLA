@@ -1,0 +1,44 @@
+# Python
+__pycache__
+*.pyc
+*.egg-info
+dist
+
+# Log
+*.log
+*.log.*
+
+
+# Editor
+.idea
+*.swp
+
+# Other
+.DS_Store
+wandb
+output
+
+checkpoints
+ckpts*
+
+misc
+.hypothesis
+serve_log
+*.pt
+*.pdb
+*.dssp
+foldseek
+punkt
+train_log
+host_name.txt
+ds_configs/hostfile.txt
+results_eval*
+results_scores*
+tmp
+*.pt
+*.pdb
+esm
+esm2
+Prot2Text
+results*
+flash-attention

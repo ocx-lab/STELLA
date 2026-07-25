@@ -50,7 +50,7 @@ frozen. Protein image credits: AFDB.
 ## Installation
 1. Clone this repository and navigate to STELLA folder
     ```bash
-    git clone Repo_URL_of_STELLA
+    git clone git@github.com:ocx-lab/STELLA.git
     cd STELLA
     ```
 
